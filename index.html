@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRƯƠNG CÔNG THÀNH - CV Quản trị hệ thống</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .header .position {
+            font-size: 1.3em;
+            margin-bottom: 5px;
+            opacity: 0.95;
+        }
+
+        .header .student-id {
+            font-size: 1.1em;
+            opacity: 0.9;
+            margin-bottom: 15px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 15px;
+            font-size: 0.95em;
+        }
+
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+            opacity: 0.95;
+            transition: opacity 0.3s;
+        }
+
+        .contact-info a:hover {
+            opacity: 1;
+            text-decoration: underline;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .intro-section {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            margin-bottom: 40px;
+            padding: 25px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .photo-placeholder {
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3em;
+            flex-shrink: 0;
+        }
+
+        .intro-text {
+            flex: 1;
+        }
+
+        .intro-text h3 {
+            color: #667eea;
+            margin-bottom: 12px;
+            font-size: 1.4em;
+        }
+
+        .intro-text p {
+            text-align: justify;
+            line-height: 1.8;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section h2 {
+            color: #667eea;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .skill-category h3 {
+            color: #764ba2;
+            margin-bottom: 12px;
+            font-size: 1.2em;
+        }
+
+        .skill-category ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .skill-category li {
+            padding: 8px 0 8px 25px;
+            position: relative;
+            line-height: 1.6;
+        }
+
+        .skill-category li:before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        .skills-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background: white;
+        }
+
+        .skills-table td {
+            padding: 20px;
+            border: 1px solid #e0e0e0;
+            vertical-align: top;
+        }
+
+        .skills-table ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .skills-table li {
+            padding: 6px 0 6px 20px;
+            position: relative;
+        }
+
+        .skills-table li:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        .experience-item {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #764ba2;
+        }
+
+        .experience-item h3 {
+            color: #333;
+            font-size: 1.3em;
+            margin-bottom: 8px;
+        }
+
+        .experience-item .period {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .experience-item ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .experience-item li {
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+
+        .experience-item .result {
+            margin-top: 12px;
+            padding: 10px 15px;
+            background: white;
+            border-radius: 5px;
+            border-left: 3px solid #667eea;
+        }
+
+        .education-box {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .education-box h3 {
+            color: #333;
+            font-size: 1.3em;
+            margin-bottom: 8px;
+        }
+
+        .education-box .period {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .education-box .gpa {
+            font-size: 1.1em;
+            color: #667eea;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .education-box ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .education-box li {
+            margin-bottom: 8px;
+        }
+
+        .cert-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .cert-item {
+            padding: 15px 20px;
+            margin-bottom: 12px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #764ba2;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .cert-name {
+            font-weight: 600;
+            color: #333;
+        }
+
+        .cert-status {
+            color: #666;
+            font-size: 0.95em;
+        }
+
+        .highlights {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            padding: 25px;
+            border-radius: 8px;
+        }
+
+        .highlights ul {
+            margin-left: 20px;
+        }
+
+        .highlights li {
+            margin-bottom: 12px;
+            line-height: 1.7;
+        }
+
+        .links-section {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .links-section ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .links-section li {
+            margin-bottom: 10px;
+        }
+
+        .links-section a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .links-section a:hover {
+            color: #764ba2;
+            text-decoration: underline;
+        }
+
+        .notes-section {
+            background: #fff3cd;
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 4px solid #ffc107;
+        }
+
+        .notes-section h3 {
+            color: #856404;
+            margin-bottom: 15px;
+        }
+
+        .notes-section ol {
+            margin-left: 20px;
+        }
+
+        .notes-section li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            color: #666;
+            font-style: italic;
+        }
+
+        @media (max-width: 768px) {
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .intro-section {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .skills-table {
+                display: block;
+            }
+
+            .skills-table td {
+                display: block;
+                width: 100%;
+            }
+
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .container {
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>TRƯƠNG CÔNG THÀNH</h1>
+            <div class="position">Quản trị hệ thống (Ứng viên)</div>
+            <div class="student-id">MSSV: 2212462</div>
+            <div class="contact-info">
+                <span>📧 <a href="mailto:your.email@example.com">your.email@example.com</a></span>
+                <span>📱 +84 [số điện thoại]</span>
+                <span>📍 Đà Lạt, Lâm Đồng</span>
+                <span>💻 <a href="https://github.com/your-github" target="_blank">GitHub</a></span>
+                <span>🔗 <a href="https://linkedin.com/in/your-profile" target="_blank">LinkedIn</a></span>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="intro-section">
+                <div class="photo-placeholder">👤</div>
+                <div class="intro-text">
+                    <h3>Giới thiệu</h3>
+                    <p>Là sinh viên chuyên ngành Mạng máy tính với tinh thần kiên trì và quyết tâm "không bỏ cuộc". Năng động, ham học hỏi và chịu khó, tôi nhanh học các công nghệ mới, phục hồi sau sự cố và chủ động đưa dự án đến kết quả thực tế. Mong muốn ứng tuyển vị trí <strong>Quản trị hệ thống</strong> để ứng dụng kỹ năng mạng, Linux và tự động hóa, góp phần nâng cao độ tin cậy và hiệu quả vận hành hệ thống.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Kỹ năng</h2>
+                
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Kỹ năng chuyên môn</h3>
+                        <ul>
+                            <li>Linux (Ubuntu/CentOS), Bash, systemd, Cron</li>
+                            <li>Mạng: TCP/IP, routing/switching cơ bản, SDN (Mininet/ONOS), Round-Robin</li>
+                            <li>Lập trình: C++, C#, Python (tự động hóa, scripting)</li>
+                            <li>Công cụ: Git, Docker (cơ bản), VirtualBox, monitoring (Prometheus/Grafana cơ bản)</li>
+                            <li>Cơ sở dữ liệu: MySQL/Postgres (cơ bản)</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>Kỹ năng mềm</h3>
+                        <ul>
+                            <li>Kiên trì & chịu áp lực: kiên nhẫn khắc phục lỗi đến khi hệ thống ổn định</li>
+                            <li>Giải quyết vấn đề: phân tích nhanh, ưu tiên và thực hiện các bước khắc phục thực tế</li>
+                            <li>Làm việc nhóm & lãnh đạo nhỏ: phân công, theo dõi tiến độ và hỗ trợ thành viên</li>
+                            <li>Quản lý thời gian: sắp xếp công việc, đảm bảo hoàn thành theo deadline</li>
+                            <li>Giao tiếp kỹ thuật: viết tài liệu (runbook), trình bày và đọc hiểu tài liệu tiếng Anh</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <table class="skills-table">
+                    <tr>
+                        <td>
+                            <strong>Kỹ năng kỹ thuật chi tiết:</strong>
+                            <ul>
+                                <li><strong>Hệ thống & OS:</strong> Linux (Ubuntu/CentOS), shell scripting (Bash), systemd, Cron, xử lý sự cố hệ thống cơ bản</li>
+                                <li><strong>Mạng:</strong> TCP/IP, cơ bản routing/switching, SDN (Mininet, ONOS), cân bằng tải Round-Robin, khái niệm firewall</li>
+                                <li><strong>Lập trình & Tự động hóa:</strong> C++, C#, Python (tự động hóa, scripting, xử lý dữ liệu); Git; Docker cơ bản & ảo hoá (VirtualBox)</li>
+                                <li><strong>Giám sát & Công cụ (quen thuộc):</strong> Prometheus/Grafana, Nagios, logging & alerting cơ bản</li>
+                                <li><strong>Cơ sở dữ liệu:</strong> MySQL/Postgres cơ bản, làm sạch dữ liệu cho pipeline ML</li>
+                                <li><strong>AI & CV (ứng dụng):</strong> tiền xử lý dữ liệu, khái niệm CNN cho nhận diện ảnh</li>
+                            </ul>
+                        </td>
+                        <td>
+                            <strong>Kỹ năng mềm & Đặc điểm cá nhân:</strong>
+                            <ul>
+                                <li><strong>Kiên trì & bền bỉ:</strong> vượt qua lỗi, lặp lại sửa chữa đến khi ổn định</li>
+                                <li><strong>Lãnh đạo nhóm:</strong> quản lý nhóm nhỏ, phân công & theo dõi tiến độ</li>
+                                <li><strong>Giao tiếp:</strong> đọc & hiểu tài liệu kỹ thuật tiếng Anh</li>
+                                <li><strong>Quản lý thời gian:</strong> ưu tiên công việc khi deadline gấp</li>
+                                <li><strong>Tài liệu & kiểm thử:</strong> viết runbook, kế hoạch kiểm thử rõ ràng</li>
+                            </ul>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="section">
+                <h2>Kinh nghiệm & Dự án</h2>
+
+                <div class="experience-item">
+                    <h3>Quản lý dự án — AIoT Nhận diện cảm xúc (Nhóm 4 người)</h3>
+                    <span class="period">Tháng 6/2025 – Hiện tại</span>
+                    <ul>
+                        <li>Dẫn dắt nhóm 4 thành viên để hoàn thiện prototype AIoT trong điều kiện hạn chế phần cứng và thời gian; xác định milestones và phân công nhiệm vụ để duy trì tiến độ.</li>
+                        <li>Xây dựng pipeline tiền xử lý ảnh, huấn luyện & đánh giá mô hình CNN phục vụ nhận diện cảm xúc; tích hợp với ESP32 để gửi cảnh báo.</li>
+                    </ul>
+                    <div class="result">
+                        <strong>Kết quả:</strong> Prototype hoạt động nhận diện cảm xúc trên khuôn mặt và gửi cảnh báo tới ESP32; có tài liệu hướng dẫn và video demo trên GitHub.
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <h3>Thành viên nghiên cứu — Codeamica (Nền tảng học tập tích hợp AI) — Nhóm 7</h3>
+                    <span class="period">Tháng 12/2024 – Tháng 3/2025</span>
+                    <ul>
+                        <li>Thu thập, làm sạch và tối ưu dữ liệu huấn luyện; thiết kế các bước tiền xử lý để giảm nhiễu dữ liệu và ổn định quá trình huấn luyện.</li>
+                        <li>Thực hiện kiểm thử lặp lại và cải tiến giao diện dựa trên phản hồi.</li>
+                    </ul>
+                    <div class="result">
+                        <strong>Kết quả:</strong> Hoàn thành MVP website tích hợp tính năng AI hỗ trợ học tập; đóng góp phần tài liệu và demo cuối cùng.
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <h3>Dự án cá nhân — Load Balancer SDN (Round-Robin)</h3>
+                    <span class="period">Tháng 1/2025 – Tháng 4/2025</span>
+                    <ul>
+                        <li>Nghiên cứu kiến trúc SDN và triển khai prototype cân bằng tải Round-Robin trên Mininet/ONOS.</li>
+                        <li>Xây dựng script phát sinh lưu lượng và monitoring để thu thập băng thông và packet-loss; điều chỉnh logic phân phối sau các lần lỗi kiểm thử.</li>
+                    </ul>
+                    <div class="result">
+                        <strong>Kết quả:</strong> Prototype cân bằng tải có thể tái tạo với dashboard giám sát và runbook hướng dẫn.
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Học vấn</h2>
+                <div class="education-box">
+                    <h3>Đại học Đà Lạt — Cử nhân Mạng Máy tính</h3>
+                    <span class="period">Tháng 9/2022 – Tháng 2/2027 (dự kiến)</span>
+                    <div class="gpa">GPA: 3.43 / 4.00</div>
+                    <ul>
+                        <li>Đề tài nghiên cứu: "Phát triển nền tảng học tập tích hợp AI".</li>
+                        <li>Bài báo hội thảo: ICT 2025 — "Cân bằng tải trong mạng SDN sử dụng thuật toán Round Robin".</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Chứng chỉ</h2>
+                <ul class="cert-list">
+                    <li class="cert-item">
+                        <span class="cert-name">CCNA</span>
+                        <span class="cert-status">Đang học (dự kiến hoàn thành: [mm/yyyy])</span>
+                    </li>
+                    <li class="cert-item">
+                        <span class="cert-name">AWS Academy Graduate</span>
+                        <span class="cert-status">Hoàn thành (26 Sep 2025)</span>
+                    </li>
+                    <li class="cert-item">
+                        <span class="cert-name">AI Opportunity in Lam Dong</span>
+                        <span class="cert-status">Hoàn thành (Jun 2025)</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>Điểm nhấn & Tác động</h2>
+                <div class="highlights">
+                    <p style="margin-bottom: 15px; font-style: italic; color: #667eea; font-weight: 600;">Nhấn mạnh tinh thần kiên trì:</p>
+                    <ul>
+                        <li>Hoàn thiện nhiều prototype (AIoT, SDN load balancer, nền tảng AI học tập) bằng cách lặp lại khắc phục lỗi và giữ vững tinh thần nhóm.</li>
+                        <li>Khắc phục sự cố huấn luyện mô hình bằng cách cải tiến tiền xử lý dữ liệu và chu trình kiểm thử lặp.</li>
+                        <li>Soạn runbook và tài liệu để người khác có thể tái tạo và vận hành hệ thống.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Liên kết & Portfolio</h2>
+                <div class="links-section">
+                    <ul>
+                        <li>📂 GitHub: <a href="https://github.com/your-repo-link" target="_blank">your-repo-link</a> (SDN project, AIoT demo, scripts)</li>
+                        <li>🎥 Demo / Video: <a href="https://drive.google.com/your-link" target="_blank">link đến demo hoặc Drive</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Ghi chú & Các bước tiếp theo</h2>
+                <div class="notes-section">
+                    <h3>Khuyến nghị:</h3>
+                    <ol>
+                        <li>Thêm số liệu cụ thể cho các dự án khi có (ví dụ: độ chính xác mô hình, số luồng kiểm thử, tỉ lệ lỗi giảm).</li>
+                        <li>Cập nhật README và GIF/Video demo lên GitHub để nhà tuyển dụng xem nhanh.</li>
+                        <li>Nhấn mạnh từ khóa liên quan System Admin (Bash, Cron, Docker, backup & recovery, monitoring) trong CV gửi cho từng job.</li>
+                        <li>Chuẩn bị thư ứng tuyển 1 trang nêu 2 câu chuyện thất bại → học được → thành công để chứng minh tinh thần kiên trì.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>*Người tham khảo sẽ cung cấp khi yêu cầu.*</p>
+        </div>
+    </div>
+</body>
+</html>
